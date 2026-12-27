@@ -1,0 +1,26 @@
+# STM32CubeIDE / ARM GCC build outputs
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.bin
+*.hex
+*.srec
+
+# IDE & OS artifacts
+.metadata/
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*~
+
+# Python cache (for tools/decode_blackbox.py)
+__pycache__/
+*.py[cod]
